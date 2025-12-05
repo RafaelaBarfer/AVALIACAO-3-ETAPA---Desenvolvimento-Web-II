@@ -1,0 +1,270 @@
+/* ============================
+   CONFIGURAÇÕES GERAIS
+============================ */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: #1da1f2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ============================
+   CONTAINER CENTRAL
+============================ */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ============================
+   CABEÇALHO (PARCIAL)
+============================ */
+.topo {
+    width: 100%;
+    padding: 15px 0;
+    border-bottom: 1px solid #222;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.topo h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.usuario-logado {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* ============================
+   AVATARES
+============================ */
+.avatar-header img,
+.avatar-post img,
+.avatar-pesquisa img,
+.perfil-info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avatar-post img {
+    width: 48px;
+    height: 48px;
+}
+
+.avatar-pesquisa img {
+    width: 45px;
+    height: 45px;
+}
+
+.perfil-info img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 10px;
+}
+
+/* ============================
+   FORMULÁRIOS
+============================ */
+form {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 14px;
+    color: #ccc;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #333;
+    border-radius: 25px;
+    background: #111;
+    color: #fff;
+}
+
+textarea {
+    border-radius: 10px;
+    resize: none;
+}
+
+/* BOTÕES */
+input[type="submit"],
+button {
+    width: 100%;
+    background-color: #1da1f2;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:disabled,
+input[type="submit"]:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+
+button:hover:not(:disabled),
+input[type="submit"]:hover:not(:disabled) {
+    background-color: #1993db;
+}
+
+/* ============================
+   POSTS NO FEED
+============================ */
+.lista-posts h2,
+.novo-post h2,
+.seguindo h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.post {
+    background-color: #111;
+    border: 1px solid #222;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 18px;
+}
+
+.post header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.post header div strong {
+    font-size: 16px;
+    color: #fff;
+}
+
+.post header small {
+    color: #888;
+}
+
+.post p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+/* AÇÕES DO POST */
+.acoes-post {
+    margin-top: 15px;
+}
+
+.acoes-post span {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.acoes-post button {
+    width: auto;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-left: 5px;
+}
+
+/* ============================
+   SEÇÃO "VOCÊ ESTÁ SEGUINDO"
+============================ */
+.seguindo ul {
+    list-style: none;
+    padding: 0;
+}
+
+.seguindo li a {
+    font-weight: bold;
+}
+
+/* ============================
+   PERFIL
+============================ */
+.perfil-info {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.perfil-info h2 {
+    margin: 5px 0;
+    font-size: 24px;
+}
+
+.perfil-info p {
+    margin: 3px 0;
+    color: #ccc;
+}
+
+/* BOTÃO - EDITAR PERFIL */
+button.voltar {
+    background: #444;
+}
+
+button.voltar:hover {
+    background: #666;
+}
+
+/* ============================
+   PESQUISA
+============================ */
+.usuario-pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ============================
+   MENSAGENS DE ERRO/SUCESSO
+============================ */
+.erro {
+    background: #a00;
+    padding: 10px;
+    border-radius: 5px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.sucesso {
+    background: #0a0;
+    padding: 10px;
+    border-radius: 5px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* ============================
+   RODAPÉ
+============================ */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    border-top: 1px solid #222;
+    color: #888;
+}
